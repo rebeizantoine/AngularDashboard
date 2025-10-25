@@ -1,0 +1,34 @@
+<div class="layout">
+  <!-- Sidebar -->
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+    <mat-toolbar color="primary">
+      <span>Analytics Dashboard</span>
+    </mat-toolbar>
+
+    <div class="dashboard-grid">
+      <div class="stat-row">
+        <app-stat-card
+          icon="trending_up"
+          label="Revenue"
+          value="$20,000"
+          color="blue"
+        ></app-stat-card>
+        <app-stat-card
+          icon="shopping_cart"
+          label="Orders"
+          value="1,240"
+          color="green"
+        ></app-stat-card>
+        <app-stat-card icon="people" label="Customers" value="875" color="orange"></app-stat-card>
+        <app-stat-card icon="show_chart" label="Growth" value="15%" color="purple"></app-stat-card>
+      </div>
+
+      <div class="charts-row">
+        <app-sales-chart></app-sales-chart>
+        <app-sales-pie></app-sales-pie>
+      </div>
+    </div>
+  </div>
+</div>

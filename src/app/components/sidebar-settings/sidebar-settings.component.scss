@@ -1,0 +1,66 @@
+.page-container {
+  padding: 24px;
+  color: #ffffff;
+  background-color: #0f1420;
+  height: 100%;
+}
+
+h1,
+h2 {
+  color: #90caf9;
+}
+
+p {
+  margin-bottom: 24px;
+  color: #d1d5db;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  background-color: #161b28;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+
+  .avatar {
+    width: 64px;
+    height: 64px;
+    background-color: #243047;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 16px;
+    color: #90caf9;
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
+
+  .info {
+    .name {
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .email {
+      font-size: 0.9rem;
+      color: #d1d5db;
+    }
+  }
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #243047;
+  color: #ffffff;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #3b4a63;
+  }
+}

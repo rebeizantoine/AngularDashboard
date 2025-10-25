@@ -1,0 +1,43 @@
+.stat-card {
+  display: flex;
+  align-items: center;
+  background: #1c1f2b;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.icon {
+  font-size: 36px;
+  margin-right: 16px;
+  color: white;
+}
+
+.info .label {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.info .value {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.blue {
+  border-left: 4px solid #2196f3;
+}
+.green {
+  border-left: 4px solid #4caf50;
+}
+.orange {
+  border-left: 4px solid #ff9800;
+}
+.purple {
+  border-left: 4px solid #9c27b0;
+}

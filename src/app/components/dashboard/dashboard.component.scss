@@ -1,0 +1,72 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #0f1420;
+  color: white;
+}
+
+app-sidebar-dashboard {
+  flex: 0 0 240px; /* Sidebar width */
+  display: flex;
+}
+.mat-toolbar {
+  background-color: #0f1420;
+}
+.mat-toolbar span {
+  color: #fff;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+lbar {
+  background-color: #1e2638 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.dashboard-grid {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.charts-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+/* sidebar-dashboard.component.scss */
+.layout {
+  display: flex;
+  min-height: 100vh; /* full height */
+}
+
+app-sidebar-dashboard {
+  width: 250px; /* fixed sidebar width */
+  flex-shrink: 0;
+}
+
+.main-content {
+  flex: 1; /* take remaining space */
+  display: flex;
+  flex-direction: column;
+}
+/* sidebar-dashboard.component.scss */
+.sidebar {
+  width: 100%; /* Fill the component’s flex width */
+  background-color: #1e1e2f;
+  color: white;
+  height: 100vh;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}

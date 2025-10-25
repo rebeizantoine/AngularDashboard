@@ -1,0 +1,26 @@
+<nav class="sidebar">
+  <h2 class="logo">Analytics</h2>
+
+  <ul class="menu">
+    <li
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      routerLink="/dashboard"
+    >
+      <span class="icon">📊</span>
+      <span class="label">Dashboard</span>
+    </li>
+    <li routerLinkActive="active" routerLink="/sales">
+      <span class="icon">📈</span>
+      <span class="label">Sales</span>
+    </li>
+    <li routerLinkActive="active" routerLink="/customers">
+      <span class="icon">👥</span>
+      <span class="label">Customers</span>
+    </li>
+    <li routerLinkActive="active" routerLink="/settings">
+      <span class="icon">⚙️</span>
+      <span class="label">Settings</span>
+    </li>
+  </ul>
+</nav>

@@ -1,0 +1,17 @@
+/* layout.component.scss */
+.layout {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+}
+
+app-sidebar-dashboard {
+  flex: 0 0 240px; /* fixed sidebar width */
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  background-color: #0f1420;
+  overflow-y: auto;
+}

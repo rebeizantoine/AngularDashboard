@@ -1,0 +1,32 @@
+.page-container {
+  padding: 24px;
+  color: #ffffff;
+  background-color: #0f1420;
+  height: 100%;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  color: #90caf9;
+}
+
+p {
+  margin-bottom: 24px;
+  color: #d1d5db;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+
+  .chart-placeholder {
+    background-color: #161b28;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #90caf9;
+  }
+}

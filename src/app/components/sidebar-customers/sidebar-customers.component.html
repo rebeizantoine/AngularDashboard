@@ -1,0 +1,14 @@
+<div class="page-container">
+  <h1>Customers Page</h1>
+  <p>Manage and view all customer data.</p>
+
+  <div class="customer-list">
+    <div class="customer-card" *ngFor="let c of customers">
+      <div class="avatar">{{ c.initials }}</div>
+      <div class="info">
+        <div class="name">{{ c.name }}</div>
+        <div class="email">{{ c.email }}</div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,22 @@
+<div class="page-container">
+  <h1>Settings</h1>
+  <p>Manage your profile and dashboard preferences.</p>
+
+  <div class="settings-section">
+    <h2>Profile</h2>
+    <div class="profile-card">
+      <div class="avatar">AR</div>
+      <div class="info">
+        <div class="name">Antoine Rebeiz</div>
+        <div class="email">antoine@example.com</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="settings-section">
+    <h2>Dashboard Theme</h2>
+    <button (click)="toggleTheme()">
+      {{ isDark ? 'Switch to Light Theme' : 'Switch to Dark Theme' }}
+    </button>
+  </div>
+</div>
